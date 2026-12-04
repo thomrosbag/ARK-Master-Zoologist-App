@@ -1,2 +1,2 @@
 # ARK-Master-Zoologist-App
-This is my very first project with Python and SQL ever.
+A Python-based ARK: Survival Ascended creature tracker for managing taming progress and structured creature data.
