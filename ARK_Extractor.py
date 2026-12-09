@@ -28,6 +28,7 @@ def search_creature():
 
         with open(database_path, 'r', encoding="utf-8-sig") as f:
             reader = csv.reader(f, delimiter=";")
+            next(reader, None)
             for row in reader:
                 if row[1].strip().lower() == search_query:
                     print(f"\nName: {row[1]}.")
@@ -38,7 +39,7 @@ def search_creature():
                     print(f"Tamed: {row[6]}.")
                     print("----------------------------------")
                     print("\nSo, survivor. Would you like to:")
-                    print(f"[1] Mark the {row[1]} as tamed?(NOT FUNCTIONAL YET)")
+                    print(f"[1] Mark the {row[1]} as tamed?")
                     print("[2] Search for a different creature?")
                     print("[3] Return to the main menu?")
 

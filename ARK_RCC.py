@@ -1,3 +1,4 @@
+from ARK_Updater import mark_as_tamed
 from ARK_Extractor import clear_screen
 import csv
 import random
@@ -52,9 +53,28 @@ def rcc():
         challenge_choice = input("Choose a number to continue:")
 
         if challenge_choice == "1":
-            print("Challenge accepted!")
-            input("Press Enter to return to the main menu...")
-            return
+            print("\nChallenge accepted!")
+            print("I'll be waiting for you, survivor!")
+
+            while True:
+                print(f"\nHave you successfully tamed the {random_creature[1]}?")
+                print("[1] Yes, mark as tamed.")
+                print("[2] No, return to the main menu.")
+
+                result = input("\nChoose a number to continue: ").strip()
+
+                if result == "1":
+                    mark_as_tamed(random_creature[0])
+                    input("Press Enter to return to the main menu...")
+                    return
+
+                elif result == "2":
+                    print("Better luck next time, survivor!")
+                    input("Press Enter to continue...")
+                    return
+
+                else:
+                    print("Invalid choice, survivor!")
 
         elif challenge_choice == "2":
             continue

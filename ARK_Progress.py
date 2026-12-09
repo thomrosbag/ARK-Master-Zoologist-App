@@ -1,6 +1,5 @@
 from ARK_Extractor import clear_screen
 import csv
-import random
 from pathlib import Path
 database_path = Path(__file__).resolve().parent / "ARK_Database.csv"
 
