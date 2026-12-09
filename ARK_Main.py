@@ -2,6 +2,7 @@ from ARK_Extractor import search_creature, clear_screen
 from ARK_MainMenu import main_menu
 from ARK_RCC import rcc
 from ARK_Progress import progress
+from ARK_Data import database
 
 while True:
     clear_screen()
@@ -17,8 +18,7 @@ while True:
 
     # [3] Database
     elif choice == "3":
-        print("I'm still working on that feature, survivor!")
-        input("Press Enter to continue...")
+        database()
 
     # [4] Random Creature Challenge
     elif choice == "4":

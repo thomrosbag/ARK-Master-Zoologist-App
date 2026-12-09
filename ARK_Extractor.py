@@ -1,3 +1,4 @@
+from ARK_Updater import mark_as_tamed
 import csv
 import os
 from pathlib import Path
@@ -48,7 +49,7 @@ def search_creature():
                 input("Press Enter to try again...")
                 continue
         if search_choice == "1":
-            print("I'm still working on that feature, survivor!")
+            mark_as_tamed(row[0])
             input("Press Enter to continue...")
 
         elif search_choice == "2":
