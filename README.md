@@ -158,3 +158,15 @@ ARK and its associated intellectual property belong to their respective owners.
 > "Happy taming, survivor!" — Terry the Dodo 🦤
 
 **K.I.S.S. | Keep It Simple, Survivor.**
+
+## Copyright & Ownership
+
+Copyright © 2026 Thom Rosbag.
+
+All rights reserved.
+
+The ARK Master Zoologist Tracker (AMZT) is a personal software development project created and maintained by Thom Rosbag.
+
+No permission is granted to redistribute, commercially exploit or claim authorship of the original project code without prior written permission, except as permitted by applicable law or GitHub's Terms of Service.
+
+ARK and its associated intellectual property belong to their respective rights holders.
